@@ -10,4 +10,11 @@
 1. initiates all lifecycle-related function calls. the lifecycle is explained [here](there)
 2. creates and maintains `Stage`, `UI`, and perhaps others.
 
- - `Game.loop()` is the game's main loop component. it calls requestAnimationFrame() to loop itself every screen redraw. It recalculates `dt` for timing, and calls the important `Game.tick()` and `Stage.render()` to drive the game lifecycle
+####Game.loop()
+It is the game's main loop component. it calls requestAnimationFrame() to loop itself every screen redraw. It recalculates `dt` for timing, and calls the important `Game.tick()` and `Stage.render()` to drive the game lifecycle
+
+####Game.tick()
+It calls `Game.updateEntities()` every tick to update all related game objects, and then spawns a new enemy if needed.
+
+####Game.addPower(), Game.reducePower() and Game.getAvailablePower()
+Manages the power for structures, should actually be abstracted into its own object. `addPower()` is called when a structure (generator or consumer) is spawn, and  `reducePower()` when they are destroyed.
