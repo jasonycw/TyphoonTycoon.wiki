@@ -1,0 +1,5 @@
+(Constructor called)
+
+tick()
+
+render()
