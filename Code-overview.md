@@ -9,7 +9,7 @@
 ##Game
 `Game` has the top-level game logics. It 
 
-1. initiates all lifecycle-related function calls. the lifecycle is explained [here](there)
+1. initiates all lifecycle-related function calls. the lifecycle is explained [here](https://github.com/jasonycw/TyphoonTycoon/wiki/Lifecycle)
 2. creates and maintains `Stage`, `UI`, and perhaps others.
 
 ####Game.loop()
