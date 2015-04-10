@@ -25,3 +25,6 @@ Medium power consumption
 Exerts a repel force at 1 typhoon around it. It may push the entire typhoon away (or the other way?) depends on how you place it.
 
 High power consumption
+
+## Power Plants
+You start with the basic PowerPlant
